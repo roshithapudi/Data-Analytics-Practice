@@ -2,6 +2,8 @@
 
 This folder contains my hands-on Microsoft Excel practice work as part of my Data Analytics learning journey.
 
+📥 [Download Basic Excel Practice Workbook](Basic-Excel-Practice.xlsx)
+
 ## 📁 Practice Workbook
 
 **Basic Excel Practice**
