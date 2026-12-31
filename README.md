@@ -1,4 +1,4 @@
-📚 Data Analytics Practice
+# 📚 Data Analytics Practice
 
 Welcome to my Data Analytics Practice repository!
 
@@ -6,33 +6,29 @@ I am a Computer Science – Data Science student building my skills in Data Anal
 
 This repository documents my learning journey across four key areas.
 
-📂 Learning Areas
+## 📂 Learning Areas
 
-🐍 Python
-
+### 🐍 Python
 Learning Python programming, loops, functions, NumPy, Pandas and data analysis.
 
-"Explore Python Practice →" (./Python/)
+[Explore Python Practice](https://github.com/roshithapudi/Data-Analytics-Practice/tree/main/Python)
 
-🗄️ SQL
-
+### 🗄️ SQL
 Practising SQL queries, filtering, sorting, joins, subqueries and window functions.
 
-"Explore SQL Practice →" (./SQL/)
+[Explore SQL Practice](https://github.com/roshithapudi/Data-Analytics-Practice/tree/main/SQL)
 
-📊 Power BI
-
+### 📊 Power BI
 Learning data visualization, dashboards, DAX and data modelling.
 
-"Explore Power BI Practice →" (./Power-BI/)
+[Explore Power BI Practice](https://github.com/roshithapudi/Data-Analytics-Practice/tree/main/Power-BI)
 
-📈 Excel
-
+### 📈 Excel
 Practising formulas, data cleaning, Pivot Tables, charts and dashboards.
 
-"Explore Excel Practice & Projects →" (./Excel/)
+[Explore Excel Practice & Projects](https://github.com/roshithapudi/Data-Analytics-Practice/tree/main/Excel)
 
-🎯 Repository Goals
+## 🎯 Repository Goals
 
 - Strengthen fundamental concepts.
 - Practise regularly through hands-on exercises.
@@ -40,7 +36,7 @@ Practising formulas, data cleaning, Pivot Tables, charts and dashboards.
 - Develop practical Data Analytics skills.
 - Build confidence through real-world datasets and projects.
 
-🌱 Learning Journey
+## 🌱 Learning Journey
 
 I regularly update this repository with practice exercises, notes, SQL queries, Python programs and dashboards as I learn.
 
@@ -48,4 +44,4 @@ My goal is to grow from a beginner into a skilled Data Analyst through continuou
 
 ---
 
-Learning step by step. Practising consistently. Growing every day. 🚀
+*Learning step by step. Practising consistently. Growing every day.* 🚀
