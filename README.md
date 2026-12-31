@@ -1,34 +1,51 @@
-# 📚 Data Analytics Practice
+📚 Data Analytics Practice
 
 Welcome to my Data Analytics Practice repository!
 
-I am a Computer Science student building my skills in Data Analytics through consistent learning, hands-on exercises, coding practice, and small projects.
+I am a Computer Science – Data Science student building my skills in Data Analytics through consistent learning, hands-on exercises, coding practice and projects.
 
-This repository contains my practice work and learning progress across four key areas.
+This repository documents my learning journey across four key areas.
 
-## 📂 Learning Areas
+📂 Learning Areas
 
-| Area | Topics |
-|---|---|
-| 🐍 Python | Basics, loops, functions, NumPy, Pandas and data analysis |
-| 🗄️ SQL | Queries, filtering, joins, subqueries and window functions |
-| 📊 Power BI | Data visualization, dashboards, DAX and data modelling |
-| 📈 Excel | Formulas, data cleaning, Pivot Tables, charts and dashboards |
+🐍 Python
 
-## 🎯 Repository Goals
+Learning Python programming, loops, functions, NumPy, Pandas and data analysis.
+
+"Explore Python Practice →" (./Python/)
+
+🗄️ SQL
+
+Practising SQL queries, filtering, sorting, joins, subqueries and window functions.
+
+"Explore SQL Practice →" (./SQL/)
+
+📊 Power BI
+
+Learning data visualization, dashboards, DAX and data modelling.
+
+"Explore Power BI Practice →" (./Power-BI/)
+
+📈 Excel
+
+Practising formulas, data cleaning, Pivot Tables, charts and dashboards.
+
+"Explore Excel Practice & Projects →" (./Excel/)
+
+🎯 Repository Goals
 
 - Strengthen fundamental concepts.
 - Practise regularly through hands-on exercises.
 - Improve problem-solving and analytical thinking.
-- Develop practical data analytics skills.
+- Develop practical Data Analytics skills.
 - Build confidence through real-world datasets and projects.
 
-## 🌱 Learning Journey
+🌱 Learning Journey
 
-I will regularly update this repository with practice exercises, notes, queries, code and dashboards as I learn.
+I regularly update this repository with practice exercises, notes, SQL queries, Python programs and dashboards as I learn.
 
-**My goal is to grow from a beginner into a skilled Data Analyst through continuous learning and practical experience.**
+My goal is to grow from a beginner into a skilled Data Analyst through continuous learning and practical experience.
 
 ---
 
-*Learning step by step. Practising consistently. Growing every day.* 🚀
+Learning step by step. Practising consistently. Growing every day. 🚀
